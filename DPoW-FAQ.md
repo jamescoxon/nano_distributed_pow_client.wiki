@@ -6,6 +6,9 @@
 ### What is the Distributed Proof of Work (DPoW) System?
 The DPoW system is the The Nano Center solution to helping the Nano community-supported services, such as faucets, tipping bots, and wallets. It allows any user to support the nano network by computing the required work for transactions.
 
+### How can I see statistics on the DPoW network?
+The DPoW Network has a dashboard that is located [here](https://distributedpow.tk). You can see how many clients are connected, a list of services utilizing the network, and detailed statistics on PoW generation. 
+
 ### How can I use it?
 The work is distributed by a centralized server, and you should use one of the available clients:
 * [Python client](https://github.com/jamescoxon/nano_distributed_pow_client) - more performance and configurable, harder to setup, intended for continuous use
@@ -23,9 +26,9 @@ Not necessarily, especially if you have a slow node. A representative, however, 
 DPoW was created because many users wanted to help the network in some other way.
 
 ### Why would someone want to offer his computer for DPoW?
-It runs on the same principle of running a node - we believe users will want to help the Nano network and services simply because they want them to exist. Moreover, there are plans of doing small payouts to users in the future, proportionally to the amount of work done.
+It runs on the same principle of running a node - we believe users will want to help the Nano network and services simply because they want them to exist. Moreover, there are small payouts to clients, proportionally to the amount of work done.
 
-### Is this why I need to give my address as a work peer?
+### Is this why I need to give my account as a work peer?
 Exactly.
 
 ### Do services pay for all of this?
