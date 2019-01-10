@@ -7,7 +7,7 @@
 The DPoW system is the The Nano Center solution to helping the Nano community-supported services, such as faucets, tipping bots, and wallets. It allows any user to support the nano network by computing the required work for transactions.
 
 ### How can I see statistics on the DPoW network?
-The DPoW Network has a dashboard that is located [here](https://distributedpow.tk). You can see how many clients are connected, a list of services utilizing the network, and detailed statistics on PoW generation. 
+The DPoW Network has a dashboard that is located at [https://dpow.nanocenter.org/](https://dpow.nanocenter.org/). You can see how many clients are connected, a list of services utilizing the network, and detailed statistics on PoW generation. 
 
 ### How can I use it?
 The work is distributed by a centralized server, and you should use one of the available clients:
